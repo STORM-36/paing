@@ -1,0 +1,13 @@
+__pycache__/
+*.py[cod]
+.streamlit/secrets.toml
+pdf-render*/
+template-render*/
+template-unzip/
+*.tmp
+
+# Superseded aggregate-only prototype files; the category pipeline is the
+# authoritative project version.
+analyze_bangladesh_trade.py
+bangladesh_trade_monthly_FY2024-25_FY2025-26.csv
+bangladesh_trade_trends.png
